@@ -243,6 +243,7 @@ print(f"\n1부터 10까지의 합: {total}")  # 최종 결과 출력
 
 # Activity 2 -(4) 
 ## Q. 이미지나 PDF 파일 업로드 후 이 이미지(또는 문서)를 설명해줘. 
+![KakaoTalk_20260322_130712735](https://github.com/user-attachments/assets/2d3d5cc3-8ea5-4740-bc72-cf7e18034b51)
 ### **♦️Gemini**
 ```
 제시해주신 이미지는 미니멀하고 감각적인 디자인의 도서 시리즈를 담고 있습니다. 사진의 주요 특징은 다음과 같습니다.
