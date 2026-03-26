@@ -54,4 +54,5 @@
 
 ## Activity 3 : 과일 분류 AI 만들기
 <img width="1540" height="788" alt="스크린샷 2026-03-27 015136" src="https://github.com/user-attachments/assets/de2ce1c7-12e5-42eb-bfee-3fad182e94e0" />
+⬇️ 레몬과 귤 사진 3개 각각 추가
 <img width="1556" height="791" alt="스크린샷 2026-03-27 015410" src="https://github.com/user-attachments/assets/1dca7cbb-9795-4cc0-b6d4-de756af718bd" />
