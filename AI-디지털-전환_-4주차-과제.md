@@ -1,7 +1,6 @@
 # 실습 1: 토큰화 체험
 ## OpenAI Tokenizer 실습
 ### 실습(2) - 영어 문장 입력 후 토큰 수 확인
-<img width="891" height="800" alt="스크린샷 2026-04-03 191521" src="https://github.com/user-attachments/assets/202fee83-ad92-4a3f-816a-9133ce800db0" />
 
 ### 실습(3) - 같은 의미의 한국어 문장 입력 후 비교 
 <img width="885" height="795" alt="스크린샷 2026-04-03 191603" src="https://github.com/user-attachments/assets/40c347e8-f5e0-487d-b6d5-54bd550dc2a6" />
