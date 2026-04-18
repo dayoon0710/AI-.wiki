@@ -289,5 +289,6 @@ int main(void)
     }
 }
 
-
 ## 2) 코드 리팩토링 요청
+<img width="703" height="693" alt="스크린샷 2026-04-18 140049" src="https://github.com/user-attachments/assets/d4fb1a4f-923e-4494-b44f-3298336f8f2c" />
+<img width="641" height="476" alt="스크린샷 2026-04-18 140058" src="https://github.com/user-attachments/assets/b73dae12-1cbb-4d20-94e3-c539576fe58c" />
