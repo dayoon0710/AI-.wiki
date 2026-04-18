@@ -288,7 +288,31 @@ int main(void)
         }
     }
 }
+```
 
 ## 2) 코드 리팩토링 요청
 <img width="703" height="693" alt="스크린샷 2026-04-18 140049" src="https://github.com/user-attachments/assets/d4fb1a4f-923e-4494-b44f-3298336f8f2c" />
 <img width="641" height="476" alt="스크린샷 2026-04-18 140058" src="https://github.com/user-attachments/assets/b73dae12-1cbb-4d20-94e3-c539576fe58c" />
+
+## 3) 코드 분석 요청
+<img width="641" height="476" alt="스크린샷 2026-04-18 140058" src="https://github.com/user-attachments/assets/85f66409-1920-4752-81d6-462563243c06" />
+<img width="629" height="711" alt="스크린샷 2026-04-18 140420" src="https://github.com/user-attachments/assets/878c1d56-bd40-4175-bb89-a41ac50543b4" />
+<img width="620" height="742" alt="스크린샷 2026-04-18 140440" src="https://github.com/user-attachments/assets/48afa891-655f-4525-81a6-aaa9afb2cee9" />
+<img width="632" height="741" alt="스크린샷 2026-04-18 140452" src="https://github.com/user-attachments/assets/6e64c9a6-817d-4deb-9cc0-6636203632b1" />
+<img width="703" height="693" alt="스크린샷 2026-04-18 140049" src="https://github.com/user-attachments/assets/858fe65a-1fab-4eef-89bc-16a167718ef4" />
+
+
+# 실습 4: ChatGPT vs Claude 비교 
+## 1) 질문 비교 
+Claude
+<img width="467" height="227" alt="스크린샷 2026-04-18 140754" src="https://github.com/user-attachments/assets/97db7530-66cd-4a8d-834a-344a50ab768a" />
+<img width="574" height="645" alt="스크린샷 2026-04-18 140746" src="https://github.com/user-attachments/assets/18b9e73d-a74d-4141-9915-4d0858f39e4f" />
+
+Chat Gpt
+<img width="525" height="487" alt="스크린샷 2026-04-18 140818" src="https://github.com/user-attachments/assets/93e10641-b61b-433b-a5a2-b0ed6d3dda59" />
+<img width="576" height="725" alt="스크린샷 2026-04-18 140811" src="https://github.com/user-attachments/assets/d2848a12-4a24-4997-931c-3a4c19e64cb0" />
+
+## 2) 창의적 글쓰기
+![alt](url)
+<img width="465" height="305" alt="스크린샷 2026-04-18 141223" src="https://github.com/user-attachments/assets/b058246a-bd56-42ed-847a-43f1509bd57f" />
+<img width="515" height="120" alt="스크린샷 2026-04-18 141236" src="https://github.com/user-attachments/assets/c0ae7201-efa0-4ef4-b15d-3e007ed4eb3a" />
