@@ -313,6 +313,11 @@ Chat Gpt
 <img width="576" height="725" alt="스크린샷 2026-04-18 140811" src="https://github.com/user-attachments/assets/d2848a12-4a24-4997-931c-3a4c19e64cb0" />
 
 ## 2) 창의적 글쓰기
-![alt](url)
 <img width="465" height="305" alt="스크린샷 2026-04-18 141223" src="https://github.com/user-attachments/assets/b058246a-bd56-42ed-847a-43f1509bd57f" />
 <img width="515" height="120" alt="스크린샷 2026-04-18 141236" src="https://github.com/user-attachments/assets/c0ae7201-efa0-4ef4-b15d-3e007ed4eb3a" />
+
+## 3) 비교 분석
+- 논리적 분석 : Claude (글쓰기나 내용면에서 좀 더 유용)
+- 창의적 글쓰기: Chat Gpt(짧고 굵은 느낌의 내용)
+- 응답 스타일: Claude (좀 더 효율적으로 사용할 수 있음) 
+- 개인 선호도: 클로드- 4.5점(속도가 다른 AI보다 느림), ChatGPt - 3.5점(내용면이나 출처면에서 떨어지는 부분이 많으나 창의성은 괜찮음) 
