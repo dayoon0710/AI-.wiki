@@ -37,7 +37,6 @@ src="https://github.com/user-attachments/assets/6a112e32-e88b-4608-92b3-801b985f
 <img width="709" height="686" alt="스크린샷 2026-04-25 152802" src="https://github.com/user-attachments/assets/6b6ffde1-2621-4c65-9e03-10e6655f5669" />
 <img width="690" height="612" alt="스크린샷 2026-04-25 152817" src="https://github.com/user-attachments/assets/81141be5-6332-4b92-9fde-453869263fc9" />
 
-
 ## Step 2: Google 검색 연동
 <img width="757" height="669" alt="스크린샷 2026-04-25 154524" src="https://github.com/user-attachments/assets/6532a111-11fd-4103-8f5a-5027e31fba76" />
 <img width="680" height="661" alt="스크린샷 2026-04-25 154625" src="https://github.com/user-attachments/assets/f7a42911-797d-4c41-8bf6-e995a192038a" />
@@ -45,5 +44,21 @@ src="https://github.com/user-attachments/assets/6a112e32-e88b-4608-92b3-801b985f
 
 
 ## Step 3: 실용적 활용 - 생활 밀착형 검색
+<img width="741" height="634" alt="스크린샷 2026-04-25 160900" src="https://github.com/user-attachments/assets/85767477-ab94-4826-bc7a-72bcec8a9e0c" />
+<img width="711" height="686" alt="스크린샷 2026-04-25 160915" src="https://github.com/user-attachments/assets/cf09eae5-b0e3-4415-b978-115f40216725" />
+<img width="780" height="273" alt="스크린샷 2026-04-25 160923" src="https://github.com/user-attachments/assets/196d5c1a-e8a6-426e-927a-18f3b7378aa0" />
+<img width="718" height="679" alt="스크린샷 2026-04-25 161220" src="https://github.com/user-attachments/assets/40859600-b12d-4a64-8d44-d131e9d28aeb" />
+
+# 실습 4 : 3대 AI 종합 비교
+### Gemini의 답변
+<img width="663" height="675" alt="스크린샷 2026-04-25 161441" src="https://github.com/user-attachments/assets/851eb34d-f2e5-48ab-816b-56036704c9b7" />
+<img width="630" height="538" alt="스크린샷 2026-04-25 161526" src="https://github.com/user-attachments/assets/a10c3595-555c-4bd9-8a3b-16a00832b046" />
+<img width="651" height="673" alt="스크린샷 2026-04-25 161541" src="https://github.com/user-attachments/assets/3520aeb3-ce40-4ef5-b045-cfc6a07ac894" />
+<img width="614" height="134" alt="스크린샷 2026-04-25 161550" src="https://github.com/user-attachments/assets/052eef89-ed3d-464c-8374-d9e6a9383f47" />
+
+### ChatGpt의 답변 
+<img width="755" height="747" alt="스크린샷 2026-04-25 161733" src="https://github.com/user-attachments/assets/575e76fd-9a45-49ed-a64f-b4efcbdf7680" />
+<img width="739" height="822" alt="스크린샷 2026-04-25 161759" src="https://github.com/user-attachments/assets/ceb734df-4061-4923-b948-26357f574128" />
+<img width="728" height="809" alt="스크린샷 2026-04-25 161816" src="https://github.com/user-attachments/assets/6bf3acfc-90cd-42cf-a3d4-5a0af35d6a70" />
 
 
