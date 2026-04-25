@@ -60,5 +60,25 @@ src="https://github.com/user-attachments/assets/6a112e32-e88b-4608-92b3-801b985f
 <img width="755" height="747" alt="스크린샷 2026-04-25 161733" src="https://github.com/user-attachments/assets/575e76fd-9a45-49ed-a64f-b4efcbdf7680" />
 <img width="739" height="822" alt="스크린샷 2026-04-25 161759" src="https://github.com/user-attachments/assets/ceb734df-4061-4923-b948-26357f574128" />
 <img width="728" height="809" alt="스크린샷 2026-04-25 161816" src="https://github.com/user-attachments/assets/6bf3acfc-90cd-42cf-a3d4-5a0af35d6a70" />
+<img width="750" height="807" alt="스크린샷 2026-04-25 162056" src="https://github.com/user-attachments/assets/e5f7a9fb-a69a-42b1-8b4d-928ee1490b68" />
+<img width="721" height="636" alt="스크린샷 2026-04-25 162112" src="https://github.com/user-attachments/assets/975d8f91-f3fa-4b9d-92f0-cd5e3e6e9da5" />
+
+### Claude의 답변
+<img width="815" height="682" alt="스크린샷 2026-04-25 162247" src="https://github.com/user-attachments/assets/e68d71a2-4c9d-4863-ab81-b0d30534be74" />
+<img width="576" height="720" alt="스크린샷 2026-04-25 162304" src="https://github.com/user-attachments/assets/f9537192-c5eb-4aa7-9552-6a42f6ebba6e" />
+<img width="737" height="735" alt="스크린샷 2026-04-25 162425" src="https://github.com/user-attachments/assets/dfcd0072-f09c-4277-997f-97f177d60b19" />
+<img width="712" height="310" alt="스크린샷 2026-04-25 162432" src="https://github.com/user-attachments/assets/e0d8d24b-bc98-4d7c-9b43-a5a791533bde" />
 
 
+### < 비 교 >
+* 최신 정보 정확성 : Gemini - 5점 [Google 검색, 실시간 연동되어 있어 최신 뉴스나 데이터를 즉시 반영한 답변 가능 ] 
+* 정보 풍부함 : Claude - 5점 [200K 토큰의 대형 컨텍스트 창 덕분에 긴 문서를 통째로 처리하면서도 깊이 있는 분석과 상세한 답변을 생성하는 데 강점 있음]
+* 출처 제공 : Gemini - 5점 [Google 검색과 연동되어 거의 모든 답변에 출처 링크를 자도으로 함께 제공] 
+* 전반적 만족도: Claude, ChatGpt,Gemini - 각 5점, 4.5점, 4.5점 [Claude => 지시 사항 준수, 긴 머리 처리, 글쓰기 품질에서 특히 높은 평가, ChatGpt => 범용성과 플러그인 생태계, 음성 모드  등 다양한 기능으로 일상적인 사용 만족도 높음, Gemini => Google Workspace 사용자와 멀티모달 작업에서 만족도 높음 
+
+
+# 6주차 과제 중간고사 문제 만들기 
+<img width="781" height="735" alt="스크린샷 2026-04-25 171627" src="https://github.com/user-attachments/assets/f266ee70-4815-41ae-8835-9e94a526bdf4" />
+<img width="710" height="791" alt="스크린샷 2026-04-25 171650" src="https://github.com/user-attachments/assets/4604cbd2-2d37-4b38-88ae-325d97ce51e7" />
+<img width="722" height="776" alt="스크린샷 2026-04-25 171714" src="https://github.com/user-attachments/assets/c4fe483e-a94b-4ffd-a404-e364a3f65f10" />
+<img width="682" height="781" alt="스크린샷 2026-04-25 171732" src="https://github.com/user-attachments/assets/8fcc028b-aa99-4df4-8127-426f2b4d069e" />
