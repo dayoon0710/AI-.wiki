@@ -24,4 +24,5 @@
 src="https://github.com/user-attachments/assets/6a112e32-e88b-4608-92b3-801b985f462f" />
 
 ### 코드 스크린샷 
-<img width="870" height="632" alt="스크린샷 2026-04-25 150458" src="https://github.com/user-attachments/assets/2a598d84-e367-43ab-bfc1-08496663be26" />
+<img width="750" height="695" alt="스크린샷 2026-04-25 150911" src="https://github.com/user-attachments/assets/5ab59c3c-f718-4c60-bfb4-4983df0892a0" />
+<img width="681" height="390" alt="스크린샷 2026-04-25 150932" src="https://github.com/user-attachments/assets/ea6d8241-528a-482c-a38a-e6ce4df480f2" />
