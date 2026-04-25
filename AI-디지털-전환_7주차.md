@@ -26,3 +26,24 @@ src="https://github.com/user-attachments/assets/6a112e32-e88b-4608-92b3-801b985f
 ### 코드 스크린샷 
 <img width="750" height="695" alt="스크린샷 2026-04-25 150911" src="https://github.com/user-attachments/assets/5ab59c3c-f718-4c60-bfb4-4983df0892a0" />
 <img width="681" height="390" alt="스크린샷 2026-04-25 150932" src="https://github.com/user-attachments/assets/ea6d8241-528a-482c-a38a-e6ce4df480f2" />
+
+### 수학 문제 사진
+<img width="512" height="640" alt="스크린샷 2026-04-25 152001" src="https://github.com/user-attachments/assets/b18c0b05-8061-4a5f-b046-6e69aa5e8e4c" />
+
+
+# 실습 3 :Google 서비스 연동 
+## Step 1: 영상 분석
+<img width="775" height="683" alt="스크린샷 2026-04-25 152700" src="https://github.com/user-attachments/assets/681593b6-e9d2-45c8-b309-936f589ec1ed" />
+<img width="709" height="686" alt="스크린샷 2026-04-25 152802" src="https://github.com/user-attachments/assets/6b6ffde1-2621-4c65-9e03-10e6655f5669" />
+<img width="690" height="612" alt="스크린샷 2026-04-25 152817" src="https://github.com/user-attachments/assets/81141be5-6332-4b92-9fde-453869263fc9" />
+
+
+## Step 2: Google 검색 연동
+<img width="757" height="669" alt="스크린샷 2026-04-25 154524" src="https://github.com/user-attachments/assets/6532a111-11fd-4103-8f5a-5027e31fba76" />
+<img width="680" height="661" alt="스크린샷 2026-04-25 154625" src="https://github.com/user-attachments/assets/f7a42911-797d-4c41-8bf6-e995a192038a" />
+<img width="674" height="231" alt="스크린샷 2026-04-25 154633" src="https://github.com/user-attachments/assets/a2834ee1-c00e-4165-a29c-e91bcad7fb0a" />
+
+
+## Step 3: 실용적 활용 - 생활 밀착형 검색
+
+
