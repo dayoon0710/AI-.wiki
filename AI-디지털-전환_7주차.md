@@ -16,3 +16,12 @@
 <img width="742" height="694" alt="스크린샷 2026-04-25 144813" src="https://github.com/user-attachments/assets/93a61685-8558-4d16-bd31-2f01338d9aee" />
 <img width="601" height="695" alt="스크린샷 2026-04-25 144828" src="https://github.com/user-attachments/assets/ab5b38b6-6f99-4030-bc1d-e68a1ccbdaa0" />
 
+## Step 3: 이미지 기반 질문
+### 그래프 이미지
+<img width="637" height="285" alt="스크린샷 2026-04-25 150114" src="https://github.com/user-attachments/assets/a5bf69df-d0f4-45db-be35-40f411146d03" />
+<img width="719" height="705" alt="스크린샷 2026-04-25 150217" src="https://github.com/user-attachments/assets/e8743660-6326-447e-b41b-45a83fa8289f" />
+<img width="630" height="605" alt="스크린샷 2026-04-25 150237" 
+src="https://github.com/user-attachments/assets/6a112e32-e88b-4608-92b3-801b985f462f" />
+
+### 코드 스크린샷 
+<img width="870" height="632" alt="스크린샷 2026-04-25 150458" src="https://github.com/user-attachments/assets/2a598d84-e367-43ab-bfc1-08496663be26" />
