@@ -23,3 +23,10 @@
 <img width="736" height="452" alt="스크린샷 2026-05-09 150519" src="https://github.com/user-attachments/assets/3b2ca338-10a2-4bf5-8cf6-7f9ba90d6a66" />
 
 ## 미션 2 : 풍경 이미지
+<img width="729" height="452" alt="스크린샷 2026-05-09 151917" src="https://github.com/user-attachments/assets/a70d4cd5-42ee-47dd-aef0-8f721a510463" />
+
+## 미션 3
+
+# 실습 4: 종합 프로젝트 아이디어
+## 아이디어 메모 
+- 주제: 확실하진 않지만, 가능하면  
